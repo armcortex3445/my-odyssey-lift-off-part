@@ -18,3 +18,5 @@ const mocks = {
       modulesCount: () => 6,
     }),
   };
+
+  module.exports = mocks;
